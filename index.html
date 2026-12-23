@@ -103,6 +103,7 @@ dialog{width:min(100%,560px);max-width:none;max-height:92dvh;margin:auto auto 0;
 .flip{animation:fl .3s ease-out}@keyframes fl{from{transform:rotateY(70deg)}}
 dialog[open]{animation:up .25s ease-out}@keyframes up{from{transform:translateY(60px);opacity:0}}}
 @media(min-width:760px){nav button{font-size:16px}.chips{flex-wrap:wrap}dialog{margin:auto;border-bottom:3px solid var(--line);border-radius:22px}.tiles{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}.tile{grid-template-rows:190px 1fr}.tile .ic{top:140px}}
+#box #toast{top:calc(12px + env(safe-area-inset-top));bottom:auto}
 </style></head><body>
 <nav aria-label="Bo'limlar">
 <button data-go="home"><svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg>Bugun</button>
