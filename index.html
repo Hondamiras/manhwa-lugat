@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8">
+<title>Manhwa lug'ati</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#14161c" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Lug'at">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Figtree:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--hot:#2f62e8;--sc:var(--hot);--on:#fff;--bg:light-dark(#fff,color-mix(in srgb,var(--sc) 7%,#121317));--ink:light-dark(#14161c,#f3f4f7);--soft:light-dark(color-mix(in srgb,var(--sc) 10%,#fff),color-mix(in srgb,var(--sc) 20%,#17181d));--mute:light-dark(#565b67,#b3b8c4);--red:light-dark(#c2183a,#ff8a9c);--line:light-dark(#14161c,#6b7180)}
+:root[data-c=teal]{--hot:#0b7a70}:root[data-c=violet]{--hot:#7346d9}
+:root[data-c=mono]{--hot:light-dark(#22252b,#e9eaee);--on:light-dark(#fff,#14161c);--sc:#8b909b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(88px + env(safe-area-inset-bottom))}
+h1,h2,.big{font-family:Bangers,Impact,sans-serif;font-weight:400;letter-spacing:.02em;line-height:1.08;margin:0}
+h1{font-size:36px}h2{font-size:26px}p{margin:0}
+main{max-width:1000px;margin:auto;padding:calc(20px + env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 20px max(16px,env(safe-area-inset-left))}
+button,input,textarea{font:inherit;color:inherit}
+button{min-height:48px;border:2px solid var(--line);border-radius:10px;background:var(--bg);font-weight:800;padding:8px 16px;cursor:pointer}
+button.go{background:var(--hot);color:var(--on);border-color:transparent;font-size:18px;width:100%}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+nav{position:fixed;inset:auto 0 0;z-index:5;display:grid;grid-template-columns:repeat(4,1fr);background:var(--bg);border-top:2px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav button{border:0;border-radius:0;min-height:64px;padding:6px 2px;font-size:13px;display:grid;justify-items:center;gap:2px;background:none}
+nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
+nav [aria-current=page]{background:var(--hot);color:var(--on)}
+.hero{position:relative;border:3px solid var(--line);overflow:hidden;background:var(--sc);color:#14161c}
+.hero svg{display:block;width:100%;height:clamp(290px,46vh,400px)}
+.say{position:absolute;left:14px;top:14px;max-width:235px;background:#fff;border:3px solid #14161c;border-radius:26px;padding:12px 18px}
+.say::after{content:"";position:absolute;right:34px;bottom:-15px;width:22px;height:22px;background:#fff;border:solid #14161c;border-width:0 3px 3px 0;transform:skewX(28deg) rotate(28deg)}
+.stack2{display:grid;gap:18px}
+.row{display:flex;gap:12px;align-items:center;justify-content:space-between}
+.bar{height:16px;border:2px solid var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--hot)}
+.mute{color:var(--mute);font-size:14px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;align-items:end;height:120px;text-align:center;font-size:13px}
+.days i{display:block;background:var(--hot);border-radius:4px 4px 0 0;margin-top:2px}
+.card{border:3px solid var(--line);padding:26px 20px;display:grid;gap:16px;align-content:center;min-height:300px;text-align:center;background:var(--soft)}
+.card q{font-size:23px;line-height:1.35;font-weight:600;quotes:none}
+mark{background:var(--hot);color:var(--on);padding:0 6px;border-radius:4px}
+.card .big{font-size:46px;overflow-wrap:anywhere}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.g button{padding:8px 4px}.g small{display:block;font-weight:400;font-size:13px}
+label{display:grid;gap:5px;font-weight:600}
+input,textarea{width:100%;min-height:48px;padding:10px 12px;border:2px solid var(--line);border-radius:10px;background:var(--bg);font-size:17px;font-weight:400}
+.two{display:grid;grid-template-columns:2fr 1fr;gap:12px}
+ul{list-style:none;margin:0;padding:0}li{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:14px 0;border-bottom:1px solid var(--mute)}
+li button{align-self:start}li b{font-size:19px}li p{grid-column:1/-1}
+.rank{display:grid;grid-template-columns:62px 1fr auto;gap:14px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--mute)}
+.rank .big{font-size:42px}.rank.on{background:var(--hot);color:var(--on)}.rank.on .mute{color:var(--on)}
+.pick{display:flex;gap:4px;align-items:center;font-weight:600}.pick span{margin-right:auto}
+.pick button{width:44px;min-height:44px;border:0;background:none;padding:7px}.pick i{display:block;height:30px;border-radius:50%;border:2px solid var(--bg)}.pick [aria-pressed=true] i{outline:3px solid var(--ink)}
+.pic{display:block;max-width:100%;max-height:380px;margin:auto;border:2px solid var(--line)}li .pic{margin:6px 0 0;max-height:150px;grid-column:1/-1}
+.drop{position:relative;border:2px dashed var(--line);border-radius:10px;background:var(--soft);padding:22px 16px;text-align:center;cursor:pointer;justify-items:center}.drop input{position:absolute;inset:0;height:100%;opacity:0;cursor:pointer}.drop:focus-within{outline:3px solid var(--red)}
+.vo{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:end}select{font:inherit;font-weight:400;color:inherit;width:100%;min-height:48px;padding:8px 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg)}.vo button{display:flex;align-items:center;gap:6px}.vo svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2}
+.snd{grid-column:1/-1;display:flex;gap:8px;margin-top:6px}.snd button{display:flex;align-items:center;gap:6px;min-height:44px;padding:6px 12px}.snd svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+img[data-pic]:not([src]){min-height:120px;min-width:120px;background:var(--soft)}.note{border:2px solid var(--line);border-radius:10px;background:var(--soft);padding:14px 16px;display:grid;gap:10px}.steps{padding-left:22px;margin:0;text-align:left;display:grid;gap:10px;list-style:decimal}.steps li{display:list-item;border:0;padding:0}
+.ctr{justify-content:center;flex-wrap:wrap}button:disabled{opacity:.6}
+#toast{position:fixed;left:16px;right:16px;bottom:calc(92px + env(safe-area-inset-bottom));max-width:420px;margin:auto;background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:10px;font-weight:600;z-index:6}
+@media(min-width:760px){body{padding:72px 0 0}nav{inset:0 0 auto;border:0;border-bottom:2px solid var(--line)}nav button{grid-auto-flow:column;align-items:center;justify-content:center;font-size:16px;gap:8px}#toast{bottom:24px}.home{grid-template-columns:1.25fr 1fr;align-items:start}.slim{max-width:620px;margin:auto}}
+</style></head><body>
+<nav aria-label="Bo'limlar">
+<button data-go="home"><svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg>Bugun</button>
+<button data-go="add"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Qo'shish</button>
+<button data-go="list"><svg viewBox="0 0 24 24"><path d="M4 5h7a1 1 0 0 1 1 1v14H5a1 1 0 0 1-1-1zM20 5h-7a1 1 0 0 0-1 1v14h7a1 1 0 0 0 1-1z"/></svg>So'zlarim</button>
+<button data-go="rank"><svg viewBox="0 0 24 24"><path d="m12 3 8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/></svg>Rank</button>
+</nav>
+<main id="app"></main>
+<div id="toast" role="status" hidden></div>
+<script>
+{
+const $=i=>document.getElementById(i), app=$("app");
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const IV=[1,3,7,16,35,90]; // bosqichlar orasidagi kunlar
+const RANKS=[["E",0,"Yangi uyg'ongan"],["D",200,"Omon qolgan"],["C",600,"Ovchi"],["B",1500,"Jangchi"],["A",3000,"Sardor"],["S",6000,"Afsona"]];
+// Holat. W: id -> so'z hujjati. Jami XP har bir so'zning xp maydonidan yig'iladi.
+const W=new Map();
+let state="load",col=null;
+let view="home",q=[],pos=0,kind=0,practice=false,shown=false,ok=null,typed="",won=0,find="",tm,busy=false,sure=false;
+const blank=()=>{const l=words()[0];return {w:"",x:"",t:"",m:l?l.m:"Surviving the Apocalypse",c:l?l.c:""}};
+let draft=null,ed=null,img=null; // img: {url, blob} yangi kadr yoki {url, id} saqlangan kadr
+// Sanalar mahalliy vaqt bo'yicha
+const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const inDays=n=>{const t=new Date();return iso(new Date(t.getFullYear(),t.getMonth(),t.getDate()+n))};
+const days=w=>{const u=s=>{const [y,m,d]=String(s).split("-");return Date.UTC(y,m-1,d)};return Math.max(0,Math.round((u(w.due)-u(inDays(0)))/864e5))||0};
+const words=()=>[...W.values()].filter(w=>!w.del).sort((a,b)=>b.at-a.at);
+const due=()=>words().filter(w=>days(w)===0).sort((a,b)=>a.due<b.due?-1:a.due>b.due?1:a.at-b.at);
+const xp=()=>{let n=0;W.forEach(w=>n+=w.xp||0);return n};
+const rank=()=>{let i=0;const x=xp();RANKS.forEach((r,k)=>{if(x>=r[1])i=k});return i};
+// Gapda *...* ichidagi bo'lak o'rganilayotgan so'z
+const mark=(x,w)=>{x=x.replace(/\*/g,"").trim();if(!x)return "";const s=w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+const m=x.match(new RegExp("(^|[^a-z])("+s+")(?![a-z])","i"))||x.match(new RegExp("(^|[^a-z])("+s+"[a-z]*)","i"));
+if(!m)return x;const i=m.index+m[1].length;return x.slice(0,i)+"*"+m[2]+"*"+x.slice(i+m[2].length)};
+const target=w=>(w.x.match(/\*(.+?)\*/)||[0,w.w])[1];
+const plain=w=>w.x.replace(/\*/g,"");
+const sent=(w,gap)=>w.x.split(/\*(.+?)\*/).map((p,i)=>i%2?(gap?"_____":"<mark>"+esc(p)+"</mark>"):esc(p)).join("");
+const when=d=>d===0?"bugun":d===1?"ertaga":d+" kundan keyin";
+const norm=s=>s.trim().toLowerCase().replace(/[\u2018\u2019\u02bb]/g,"'").replace(/\s+/g," ");
+const toast=t=>{$("toast").textContent=t;$("toast").hidden=false;clearTimeout(tm);tm=setTimeout(()=>$("toast").hidden=true,3200)};
+// Ovoz: qurilmadagi inglizcha ovoz; boshqa tildagi ovoz hech qachon ishlatilmaydi
+let vo="";try{vo=localStorage.getItem("ovoz")||""}catch(e){}
+const synth=window.speechSynthesis;
+const isMale=v=>/\b(male|david|mark|guy|daniel|aaron|arthur|alex|ryan|james|christopher|eric|roger|steffan|andrew|brian|gordon|rishi|oliver|tom|evan|nathan)\b|-(iom|iol|tpd|rjs|gbd)-/i.test(v.name+" "+v.voiceURI);
+const dev=()=>(synth?.getVoices()||[]).filter(v=>/^en([-_]|$)/i.test(v.lang)).sort((a,b)=>isMale(b)-isMale(a)||/US/i.test(b.lang)-/US/i.test(a.lang));
+const voices=()=>dev().map(v=>["d:"+v.voiceURI,v.name+(isMale(v)?" · erkak":"")]);
+const chosen=()=>{const l=voices(),m=dev().find(isMale);return l.some(o=>o[0]===vo)?vo:m?"d:"+m.voiceURI:l[0]?.[0]||""};
+const fillVoices=()=>{const e=$("voice");if(!e)return;const l=voices(),c=chosen();e.innerHTML=l.map(o=>`<option value="${esc(o[0])}"${o[0]===c?" selected":""}>${esc(o[1])}</option>`).join("")||"<option value=''>Inglizcha ovoz topilmadi</option>"};
+const speak=(t,slow)=>{const c=chosen();
+if(!synth||(!c&&synth.getVoices().length))return toast("Bu qurilmada inglizcha ovoz yo'q. Sozlamalardan inglizcha ovozni o'rnating");
+const u=new SpeechSynthesisUtterance(t),v=dev().find(v=>"d:"+v.voiceURI===c);u.lang=v?.lang||"en-US";if(v)u.voice=v;u.rate=slow?.6:1;
+u.onerror=e=>{if(!/interrupted|canceled/.test(e.error))toast("Bu qurilmada ovoz ishlamadi")};synth.cancel();synth.speak(u)};
+synth?.addEventListener?.("voiceschanged",fillVoices);
+const canSpeak=()=>!!(chosen()||(synth&&!synth.getVoices().length));
+const scene=`<svg viewBox="0 0 400 340" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="color-mix(in srgb,var(--sc) 85%,#fff)"/><stop offset="1" stop-color="color-mix(in srgb,var(--sc) 25%,#fff)"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0h400v340H0z"/><circle cx="285" cy="178" r="66" fill="#fff"/>
+<path fill="color-mix(in srgb,var(--sc) 60%,#fff)" d="M0 230V160h34v-18h30v40h22v-62l20 12v70h28v-34h34v52h40v-70l26-14v60h30v-34h36v44h26v-72h34v30h40v96z"/>
+<path fill="color-mix(in srgb,var(--sc) 60%,#14161c)" d="M0 280v-88h26l8-20 16 8v52h30v-68h38l6 22 12-6v70h34v-34h24v52h80v-36l18-8v30h30v-84l22 10 10-14h20v66h26v60z"/>
+<path fill="#fff" d="M12 206h8v10h-8zM92 184h8v10h-8zM106 204h8v10h-8zM326 192h8v10h-8zM344 214h8v10h-8z"/>
+<path fill="#14161c" d="M0 340v-52l60 6 34-12 52 12 60-16 74-4 60 12 60-6v60z"/>
+<g fill="#14161c"><circle cx="272" cy="172" r="12"/><path d="m259 172 3-15 9 4 6-7 3 8 8 1-4 10z"/><path d="M260 184h22l9 34-4 14 8 44h-13l-12-36-12 38h-14l12-48-3-16z"/><path d="m262 188-28 58 9-1 26-42zM280 187l22 26-5 6-20-18z"/><path d="m294 224 9-13 4 3-8 13z"/></g>
+<path stroke="#fff" stroke-width="4" stroke-linecap="round" d="m304 209 34-52"/><path fill="#e5304b" d="m262 184 20 2-2 7-16-2-30 13 6-12-16 2z"/></svg>`;
+const COL=[["blue","Moviy","#2f62e8"],["teal","Zangori-yashil","#0b7a70"],["violet","Binafsha","#7346d9"],["mono","Oq-qora","linear-gradient(90deg,#22252b 50%,#e9eaee 50%)"]];
+let color="blue";try{color=localStorage.getItem("rang")||color}catch(e){}
+const paint=()=>document.documentElement.dataset.c=color;paint();
+const picker=()=>`<div class="pick"><span>Rangni tanlang</span>${COL.map(c=>`<button data-col="${c[0]}" aria-label="${c[1]}" aria-pressed="${c[0]===color}"><i style="background:${c[2]}"></i></button>`).join("")}</div>`;
+const ICO=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zM16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></svg>`;
+const pic=w=>w.p?`<img class="pic" data-pic="${esc(w.p)}" alt="${esc(w.w)} so'zi uchragan kadr">`:"";
+// Saqlash: bitta hujjatga bir vaqtda bitta yozuv
+const chain=new Map();
+function write(id,fn){bk=null;const run=async()=>{try{await fn()}catch(e){if(e?.name==="QuotaExceededError")throw e;await new Promise(r=>setTimeout(r,600+Math.random()*600));await fn()}};
+const p=(chain.get(id)||Promise.resolve()).catch(()=>{}).then(run);chain.set(id,p);return p}
+const why=e=>e?.name==="QuotaExceededError"?"Telefonda joy qolmagan, joy bo'shatib qayta urining":"Saqlanmadi. Ilovani yopib, qayta ochib ko'ring";
+function patch(id,o){const old=W.get(id);W.set(id,{...old,...o});write(id,()=>col.doc(id).update(o)).catch(e=>{W.set(id,old);toast(why(e));if(view!=="add")refresh()})}
+// Kadr tanlash
+const dropIn=()=>img?`<img class="pic" ${img.blob?`src="${esc(img.url)}"`:`data-pic="${esc(img.id)}"`} alt="Tanlangan kadr"><button type="button" data-act="noimg">Rasmni olib tashlash</button>`:`<label class="drop">Manhwa kadrini qo'ying<span class="mute">Skrinshotni tanlang, kompyuterda Ctrl+V ham ishlaydi</span><input id="file" type="file" accept="image/*"></label>`;
+const setImg=v=>{if(img?.blob)URL.revokeObjectURL(img.url);img=v;if($("pw"))$("pw").innerHTML=dropIn()};
+let pend=null; // tayyorlanayotgan kadr: saqlash uni kutadi
+function load(f){if(!f||!f.type.startsWith("image/"))return;const u=URL.createObjectURL(f),m=new Image();
+const job=new Promise(res=>{m.onload=()=>{const k=Math.min(1,900/m.width,1400/m.height),c=document.createElement("canvas");c.width=Math.max(1,m.width*k);c.height=Math.max(1,m.height*k);const g=c.getContext("2d");g.fillStyle="#fff";g.fillRect(0,0,c.width,c.height);g.drawImage(m,0,0,c.width,c.height);c.toBlob(res,"image/jpeg",.82)};m.onerror=()=>res(null);m.src=u})
+.then(b=>{URL.revokeObjectURL(u);if(pend!==job)return;pend=null;if(b)setImg({url:URL.createObjectURL(b),blob:b});else toast("Bu rasm ochilmadi, boshqasini tanlang")});
+pend=job;if($("pw"))$("pw").innerHTML='<p class="card" style="min-height:0">Rasm tayyorlanmoqda…</p>'}
+const wait=()=>`<div class="slim card"><h2>${state==="load"?"So'zlaringiz ochilmoqda":"So'zlarni ochib bo'lmadi"}</h2><p>${state==="load"?"Bir necha soniya kuting.":"Ilovani to'liq yopib, qayta oching. Yordam bermasa, ikonkani o'chirmang: u bilan so'zlar ham o'chadi."}</p></div>`;
+// Zaxira nusxa
+let bk=null,making=false;
+const last=()=>{try{return +localStorage.getItem("lugat-zaxira")||0}catch(e){return 0}};
+const saved=()=>{try{localStorage.setItem("lugat-zaxira",Date.now())}catch(e){}};
+const backup=()=>{const n=words().length,l=last(),old=n>=3&&Date.now()-l>7*864e5;
+return `<section class="note" id="bk"><h2>Zaxira nusxa</h2><p>${old?"<b>Nusxa olish vaqti keldi.</b> ":""}${l?"Oxirgi nusxa: "+iso(new Date(l))+".":"Hali nusxa olinmagan."} So'zlar faqat shu qurilmada turadi, ikonka o'chsa, ular ham o'chadi.</p>
+${n?`<button data-act="${bk?"bksave":"bkmake"}" ${making?"disabled":""} ${bk||old?'style="background:var(--hot);color:var(--on)"':""}>${making?"Tayyorlanmoqda…":bk?"Faylni saqlash":"Zaxira nusxa olish"}</button>`:""}
+<label class="drop" style="padding:12px">Fayldan tiklash<input id="restore" type="file" accept=".json,application/json"></label></section>`};
+const redrawBk=()=>{if($("bk"))$("bk").outerHTML=backup()};
+async function makeBackup(){making=true;redrawBk();try{const {ws,ps}=await readAll(),parts=['{"app":"manhwa-lugat","v":1,"at":'+Date.now()+',"words":'+JSON.stringify(ws)+',"pics":{'];
+const used=new Set(ws.map(w=>w.p).filter(Boolean));let k=0;
+for(const p of ps){if(!used.has(p.id))continue;const u=await new Promise((a,b)=>{const f=new FileReader();f.onload=()=>a(f.result);f.onerror=b;f.readAsDataURL(new Blob([p.buf],{type:p.type}))});parts.push((k++?",":"")+JSON.stringify(p.id)+":"+JSON.stringify(u))}
+parts.push("}}");bk=new File(parts,"manhwa-lugat-"+iso(new Date())+".json",{type:"application/json"})}catch(e){toast("Nusxa tayyorlanmadi, qayta urining")}making=false;redrawBk()}
+async function saveBackup(){const f=bk;try{if(/iPhone|iPad|Android/.test(navigator.userAgent)||isIOS){if(navigator.canShare?.({files:[f]})){await navigator.share({files:[f]});saved();bk=null;redrawBk();return toast("Zaxira nusxa saqlandi")}}
+const a=document.createElement("a");a.href=URL.createObjectURL(f);a.download=f.name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000);saved();bk=null;redrawBk();toast("Zaxira fayli yuklandi")}
+catch(e){if(e?.name!=="AbortError")toast("Fayl saqlanmadi, qayta urining")}}
+const DAY=/^\d{4}-\d\d-\d\d$/,ID=/^[\w-]{1,80}$/;
+async function restore(f){let d;try{d=JSON.parse(await f.text());if(d.app!=="manhwa-lugat"||!Array.isArray(d.words))throw 0}catch(e){return toast("Bu zaxira nusxa fayli emas")}
+const str=v=>typeof v==="string"?v:"",num=v=>Number.isFinite(v)&&v>=0?Math.floor(v):0,have=new Map(words().map(w=>[norm(w.w),w.id])),ws=[],ps=[];let skip=0;
+for(const o of d.words){if(!o||!ID.test(str(o.id)))continue;const up=num(o.up)||num(o.at),cur=W.get(o.id);if(cur&&(cur.up||cur.at||0)>=up){skip++;continue}
+if(o.del){ws.push({id:o.id,del:true,xp:num(o.xp),up});continue}
+if(!str(o.w).trim()||!str(o.t).trim())continue;const h=have.get(norm(o.w));if(h&&h!==o.id){skip++;continue}have.set(norm(o.w),o.id);
+let p="";const m=str(d.pics?.[o.p]).match(/^data:(image\/(?:jpeg|png|webp|gif));base64,([A-Za-z0-9+/=]+)$/);
+if(m&&ID.test(o.p)){p=o.p;ps.push({id:p,type:m[1],buf:Uint8Array.from(atob(m[2]),c=>c.charCodeAt(0)).buffer})}
+ws.push({id:o.id,w:str(o.w),t:str(o.t),x:str(o.x),m:str(o.m),c:str(o.c),p,s:Math.min(6,num(o.s)),due:DAY.test(o.due)?o.due:inDays(0),boss:o.boss===true,xp:num(o.xp),at:num(o.at)||Date.now(),up})}
+try{await tx(["words","pics"],"readwrite",t=>{ps.forEach(p=>t.objectStore("pics").put(p));ws.forEach(w=>t.objectStore("words").put(w))});await reload();draw();const n=ws.filter(w=>!w.del).length;toast(n?n+" ta so'z tiklandi":"Yangi so'z topilmadi, hammasi joyida")}catch(e){toast(why(e))}}
+const V={
+home(){const all=words(),n=due().length,x=xp(),r=rank(),nx=RANKS[r+1],lo=RANKS[r][1],p=nx?(x-lo)/(nx[1]-lo)*100:100;
+const c=[0,1,2,3,4,5,6].map(d=>all.filter(w=>days(w)===d).length),mx=Math.max(1,...c);
+return picker()+`<div class="stack2 home" style="margin-top:10px"><div class="stack2"><div class="hero">${scene}<div class="say"><h1>${n?n+" ta so'z kutyapti!":all.length?"Bugun hammasi tayyor!":"Birinchi so'zni qo'shing!"}</h1></div></div>
+${n?`<button class="go" data-act="start">Takrorlashni boshlash</button>`:`<button class="go" data-go="add">Yangi so'z qo'shish</button>`}
+${all.length?`<button data-act="practice">Eshitib yozish mashqi</button>`:""}</div>
+<div class="stack2"><section class="stack2" style="gap:8px"><div class="row"><h2>${RANKS[r][0]}-rank</h2><b>${x}${nx?" / "+nx[1]:""} XP</b></div><div class="bar"><i style="width:${p}%"></i></div><p class="mute">${nx?`${nx[0]}-rankgacha ${nx[1]-x} XP qoldi`:"Eng yuqori rank"}</p></section>
+${all.length?`<section><h2>Keyingi 7 kun</h2><div class="days">${c.map((k,i)=>`<div>${k}<i style="height:${k?k/mx*62+6:2}px"></i>${i?"+"+i:"Bugun"}</div>`).join("")}</div></section>`:`<p>Manhwada notanish so'z uchrasa, kadrini skrinshot qilib shu yerga qo'shing. Ertasi kuni ilova uni so'raydi.</p>`}${backup()}</div></div>`},
+review(){const w=W.get(q[pos]);
+if(!w||w.del)return `<div class="slim stack2"><div class="card"><p class="big">${practice?"Barakalla!":"+"+won+" XP"}</p><p>${practice?"Mashq tugadi. U takrorlash jadvalingizni o'zgartirmaydi.":"Bugungi takrorlash tugadi. Endi manhwa o'qishga qaytsangiz bo'ladi."}</p></div><button class="go" data-go="home">Bosh sahifa</button></div>`;
+const ask=kind===0?`<p class="mute">Bu so'z nimani anglatadi?</p>${pic(w)}<p class="big">${esc(w.w)}</p>${w.p||!w.x?"":`<q>${sent(w)}</q>`}`
+:kind===1?`<p class="mute">Bo'sh joyga qaysi so'z tushadi?</p><q>${sent(w,1)}</q><p>${esc(w.t)}</p>`
+:kind===3?`<p class="mute">Eshiting va inglizcha yozing</p><div class="snd ctr"><button data-act="say">${ICO}Eshitish</button><button data-act="saySlow">${ICO}Sekin</button></div>`
+:`<p class="mute">Inglizchasini yozing</p><p class="big" style="font-size:32px">${esc(w.t)}</p>`;
+const ans=kind===0?ask+`<p style="font-size:20px"><b>${esc(w.t)}</b></p>`:`<p><b>${ok?"To'g'ri!":"To'g'ri javob:"}</b></p>${pic(w)}<p class="big">${esc(kind===1?target(w):w.w)}</p>${w.x?`<q>${sent(w)}</q>`:""}<p>${esc(w.t)}</p>`;
+const good=ok!==false;
+return `<div class="slim stack2"><div class="row"><button data-go="home">Chiqish</button><b>${practice?"Mashq · ":w.boss?"Boss so'z · ":""}${pos+1} / ${q.length}</b></div><div class="bar"><i style="width:${pos/q.length*100}%"></i></div>
+<div class="card">${shown?ans:ask}</div>
+${shown?`<button data-act="say">Talaffuzini eshitish</button>${practice?`<button class="go" data-act="next">Keyingi</button>`:`<div class="g"${good?"":' style="grid-template-columns:1fr 1fr"'}><button data-g="0">Unutdim<small>ertaga</small></button><button data-g="1">Qiyin<small>${when(IV[Math.min(5,w.s)])}</small></button>${good?`<button data-g="2" style="background:var(--hot);color:var(--on)">Bildim<small>${when(IV[Math.min(5,w.s+1)])}</small></button>`:""}</div>`}`
+:kind===0?`<button class="go" data-act="show">Tarjimasini ko'rsatish</button>`:`<form id="check" class="stack2"><input id="answer" aria-label="Javob" placeholder="Inglizcha so'z" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" value="${esc(typed)}"><button class="go">Tekshirish</button><button type="button" data-act="giveup">Bilmayman</button></form>`}</div>`},
+add(){draft||=blank();return `<form id="new" class="slim stack2"><h1>${ed?"So'zni tahrirlash":"Yangi so'z"}</h1>
+<div id="pw" class="stack2" style="gap:8px">${dropIn()}</div>
+<label>Inglizcha so'z<input id="nw" data-f="w" required autocapitalize="off" autocorrect="off" autocomplete="off" placeholder="survive" value="${esc(draft.w)}"></label>
+<label>Manhwadagi gap (ixtiyoriy)<textarea id="nx" data-f="x" rows="2" placeholder="We need to survive until morning.">${esc(draft.x)}</textarea></label>
+<label>Tarjimasi<input id="nt" data-f="t" required autocomplete="off" placeholder="omon qolmoq" value="${esc(draft.t)}"></label>
+<div class="two"><label>Manhwa<input id="nm" data-f="m" value="${esc(draft.m)}"></label><label>Bob<input id="nc" data-f="c" inputmode="numeric" placeholder="12" value="${esc(draft.c)}"></label></div>
+<button class="go" id="save">${ed?"O'zgarishni saqlash":"Saqlash (+5 XP)"}</button>${ed?`<button type="button" data-go="list">Bekor qilish</button><button type="button" id="del" data-act="del" style="color:var(--red)">So'zni o'chirish</button>`:`<p class="mute">So'z ertaga birinchi marta takrorlashga chiqadi.</p>`}</form>`},
+list(){return `<div class="slim stack2"><h1>So'zlarim</h1><div class="vo"><label>Ovozni tanlang<select id="voice"></select></label><button data-act="try">${ICO}Sinash</button></div><input id="find" type="search" aria-label="Qidirish" placeholder="So'z yoki tarjima" value="${esc(find)}"><ul id="ul">${rows()}</ul></div>`},
+rank(){const r=rank();return `<div class="slim stack2"><h1>Sizning rankingiz: ${RANKS[r][0]}</h1><div>${RANKS.map((a,i)=>`<div class="rank ${i===r?"on":""}"><span class="big">${a[0]}</span><b>${a[2]}</b><span class="mute">${a[1]} XP</span></div>`).reverse().join("")}</div><p>Bildim +10 XP, qiyin +5 XP, boss so'zni yengish +25 XP, yangi so'z +5 XP. Unutgan so'zingiz boss bo'lib qaytadi.</p></div>`}};
+function rows(){const f=find.toLowerCase(),all=words(),l=all.filter(w=>(w.w+" "+w.t).toLowerCase().includes(f));
+return l.map(w=>`<li><span><b>${esc(w.w)}</b><br>${esc(w.t)}</span><button data-edit="${esc(w.id)}" aria-label="${esc(w.w)} so'zini tahrirlash">Tahrirlash</button>${pic(w)}${w.x?`<p>${sent(w)}</p>`:""}<p class="mute">${esc([w.m,w.c&&w.c+"-bob"].filter(Boolean).join(", "))}${w.m||w.c?" · ":""}${w.s}/6 bosqich · ${when(days(w))}${w.boss?" · boss":""}</p><div class="snd"><button data-say="${esc(w.id)}">${ICO}So'z</button><button data-say="${esc(w.id)}" data-slow="1">${ICO}Sekin</button>${w.x?`<button data-say="${esc(w.id)}" data-full="1">${ICO}Gap</button>`:""}</div></li>`).join("")||`<li>${all.length?"Hech narsa topilmadi":"Hali so'z yo'q. Birinchisini Qo'shish sahifasida kiriting."}</li>`}
+function draw(top){app.innerHTML=state==="ready"?V[view]():wait();document.querySelectorAll("nav button").forEach(b=>b.dataset.go===(view==="review"?"home":view==="add"&&ed?"list":view)?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));fillVoices();if(top)scrollTo(0,0);if(view==="review"&&!shown)$("answer")?.focus({preventScroll:true})}
+// Boshqa qurilmadan yangilik kelganda yozilayotgan maydonlarga tegmaymiz
+function refresh(){if(view==="home"||view==="rank")draw();else if(view==="list"&&$("ul"))$("ul").innerHTML=rows()}
+function gain(n,before){won+=n;const b=rank();toast(b>before?"Rank oshdi! Endi siz "+RANKS[b][0]+"-rank":"+"+n+" XP")}
+// Mashq turi: 0 kartochka, 1 bo'sh joy, 2 tarjimadan yozish, 3 eshitib yozish
+function card(){shown=false;typed="";ok=null;const w=W.get(q[pos]);
+if(w&&!w.del){const g=/\*/.test(w.x);kind=practice?3:w.boss?(g?1:2):w.s===0?0:w.s===1?(g?1:2):w.s%2===0&&canSpeak()?3:2;if(kind===3)speak(w.w)}draw(1)}
+function closeForm(){pend=null;setImg(null);draft=null;ed=null;sure=false}
+async function save(){if(busy)return;const w=draft.w.trim(),t=draft.t.trim();if(!w||!t)return toast("So'z va tarjimasini yozing");
+if(words().some(o=>o.id!==ed&&norm(o.w)===norm(w)))return toast("Bu so'z ro'yxatda bor, uni So'zlarim sahifasida tahrirlang");
+busy=true;const b=$("save"),label=b.textContent;b.disabled=true;b.textContent="Saqlanmoqda…";const before=rank(),old=ed&&W.get(ed);
+try{if(pend){await pend;if(!img)throw {pic:1}}
+let p=img?.id||"";
+if(img?.blob){try{p=await addPic(img.blob)}catch(e){throw e?.name==="QuotaExceededError"?e:{pic:1}}}
+const o={w,t,x:mark(draft.x,w),m:draft.m.trim(),c:draft.c.trim(),p};
+if(old){await write(ed,()=>col.doc(ed).update(o));W.set(ed,{...W.get(ed),...o});if(old.p&&old.p!==p)delPic(old.p)}
+else{const r=col.doc(),n={...o,s:0,due:inDays(1),boss:false,xp:5,at:Date.now()};await write(r.id,()=>r.set(n));W.set(r.id,{...n,id:r.id});gain(5,before)}
+closeForm();if(old)toast("Saqlandi");view="list";find="";busy=false;draw(1)}
+catch(e){busy=false;toast(e?.pic?"Rasm yuklanmadi. Qayta urining yoki rasmsiz saqlang":why(e));if($("save")){$("save").disabled=false;$("save").textContent=label}}}
+async function remove(){const id=ed,w=W.get(id);if(busy||!w)return;busy=true;
+try{await write(id,()=>col.doc(id).set({del:true,xp:w.xp||0}));W.set(id,{id,del:true,xp:w.xp||0});if(w.p)delPic(w.p);closeForm();view="list";draw(1);toast("So'z o'chirildi")}catch(e){toast(why(e))}busy=false}
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset,cur=W.get(q[pos]);
+if(d.col){color=d.col;try{localStorage.setItem("rang",color)}catch(e){}paint();draw()}
+else if(d.act==="bkmake")makeBackup();
+else if(d.act==="bksave")saveBackup();
+else if(d.act==="noimg")setImg(null);
+else if(d.go){if(busy)return;if(ed)closeForm();view=d.go;draw(1)}
+else if(d.act==="start"){q=due().map(w=>w.id);pos=0;won=0;practice=false;view="review";card()}
+else if(d.act==="practice"){if(!canSpeak())return toast("Bu qurilmada inglizcha ovoz topilmadi");q=words().map(w=>[Math.random(),w.id]).sort((a,b)=>a[0]-b[0]).slice(0,10).map(a=>a[1]);pos=0;practice=true;view="review";card()}
+else if(d.act==="next"){pos++;card()}
+else if(d.act==="show"){shown=true;draw()}
+else if(d.act==="giveup"){ok=false;shown=true;draw(1)}
+else if(d.act==="say"||d.act==="saySlow")speak(cur.w,d.act==="saySlow");
+else if(d.act==="try")speak("Run! A horde of zombies is coming!");
+else if(d.say){const w=W.get(d.say);speak(d.full?plain(w):w.w,d.slow)}
+else if(d.edit){const w=W.get(d.edit);closeForm();ed=w.id;draft={w:w.w,x:plain(w),t:w.t,m:w.m,c:w.c};img=w.p?{id:w.p}:null;view="add";draw(1)}
+else if(d.act==="del"){if(sure)remove();else{sure=true;b.textContent="Rostdan o'chirilsinmi? Yana bosing";setTimeout(()=>{sure=false;if($("del"))$("del").textContent="So'zni o'chirish"},4000)}}
+else if(d.g&&cur&&shown){const r=rank(),x=cur.xp||0;
+if(d.g==="0"){patch(cur.id,{s:0,due:inDays(1),boss:true});toast("Bu so'z ertaga boss bo'lib qaytadi")}
+else if(d.g==="1"){patch(cur.id,{due:inDays(IV[Math.min(5,cur.s)]),xp:x+5});gain(5,r)}
+else{const n=cur.boss?25:10;patch(cur.id,{due:inDays(IV[Math.min(5,cur.s+1)]),s:Math.min(6,cur.s+1),boss:false,xp:x+n});gain(n,r)}
+pos++;card()}});
+document.addEventListener("submit",e=>{e.preventDefault();
+if(e.target.id==="check"){const w=W.get(q[pos]),v=norm($("answer").value);if(!v)return;ok=v===norm(w.w)||(kind===1&&v===norm(target(w)));shown=true;$("answer").blur();draw(1)}
+else if(e.target.id==="new")save()});
+document.addEventListener("input",e=>{const t=e.target;if(t.id==="find"){find=t.value;$("ul").innerHTML=rows()}if(t.id==="answer")typed=t.value;if(t.dataset.f&&draft)draft[t.dataset.f]=t.value});
+document.addEventListener("change",e=>{if(e.target.id==="restore"&&e.target.files[0])restore(e.target.files[0]);if(e.target.id==="file")load(e.target.files[0]);if(e.target.id==="voice"){vo=e.target.value;try{localStorage.setItem("ovoz",vo)}catch(x){}speak("Run! A horde of zombies is coming!")}});
+document.addEventListener("paste",e=>{if(view!=="add"||state!=="ready")return;const f=[...e.clipboardData.files].find(f=>f.type.startsWith("image/"));if(f){e.preventDefault();load(f)}});
+// Kun almashganda ro'yxat yangilanadi
+let day=inDays(0);document.addEventListener("visibilitychange",()=>{if(!document.hidden&&day!==inDays(0)){day=inDays(0);refresh()}});
+// Telefon xotirasi (IndexedDB): words, pics
+let dbp=null;
+const open=()=>dbp||=new Promise((a,b)=>{const q=indexedDB.open("manhwa-lugat",1);
+q.onupgradeneeded=()=>{q.result.createObjectStore("words",{keyPath:"id"});q.result.createObjectStore("pics",{keyPath:"id"})};
+q.onsuccess=()=>{const d=q.result;d.onclose=()=>dbp=null;d.onversionchange=()=>{d.close();dbp=null};a(d)};q.onerror=()=>{dbp=null;b(q.error)}});
+async function tx(names,mode,fn,again){const d=await open();try{return await new Promise((a,b)=>{const t=d.transaction(names,mode);let out;t.oncomplete=()=>a(out&&"result" in out?out.result:out);t.onabort=t.onerror=()=>b(t.error||new Error("tx"));out=fn(t)})}
+catch(e){if(again||e?.name==="QuotaExceededError")throw e;dbp=null;try{d.close()}catch(x){}return tx(names,mode,fn,true)}}
+const bc="BroadcastChannel" in window?new BroadcastChannel("manhwa-lugat"):null;
+const uid=()=>crypto.randomUUID();
+col={doc:(id=uid())=>({id,
+set:async o=>{await tx("words","readwrite",t=>{t.objectStore("words").put({...o,id,up:Date.now()})});bc?.postMessage(1)},
+update:async o=>{await tx("words","readwrite",t=>{const s=t.objectStore("words"),g=s.get(id);g.onsuccess=()=>{if(g.result)s.put({...g.result,...o,id,up:Date.now()});else t.abort()}});bc?.postMessage(1)}})};
+const addPic=async b=>{const id=uid(),buf=await b.arrayBuffer();await tx("pics","readwrite",t=>{t.objectStore("pics").put({id,buf,type:b.type})});return id};
+const delPic=id=>tx("pics","readwrite",t=>{t.objectStore("pics").delete(id)}).catch(()=>{});
+const readAll=async()=>({ws:await tx("words","readonly",t=>t.objectStore("words").getAll()),ps:await tx("pics","readonly",t=>t.objectStore("pics").getAll())});
+async function reload(){const ws=await tx("words","readonly",t=>t.objectStore("words").getAll());W.clear();ws.forEach(w=>W.set(w.id,w))}
+// Kadr ekranga yaqinlashganda o'qiladi
+const io=new IntersectionObserver(es=>es.forEach(async e=>{if(!e.isIntersecting)return;const i=e.target;io.unobserve(i);
+try{const p=await tx("pics","readonly",t=>t.objectStore("pics").get(i.dataset.pic));if(!p){i.remove();return}const u=URL.createObjectURL(new Blob([p.buf],{type:p.type}));i.onload=i.onerror=()=>URL.revokeObjectURL(u);i.src=u}catch(x){}}),{rootMargin:"400px"});
+new MutationObserver(()=>app.querySelectorAll("img[data-pic]:not([src])").forEach(i=>io.observe(i))).observe(app,{childList:true,subtree:true});
+if(bc)bc.onmessage=()=>reload().then(refresh).catch(()=>{});
+const isIOS=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+const installed=matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+// iPhone'da Safari va o'rnatilgan ilova xotirasi alohida: so'zlar yo'qolmasligi uchun avval o'rnatiladi
+if(isIOS&&!installed){document.querySelector("nav").hidden=true;app.innerHTML=`<div class="slim stack2"><div class="hero">${scene}<div class="say"><h1>Avval o'rnatib oling!</h1></div></div>
+<ol class="steps"><li>Bu sahifani <b>Safari</b>'da oching.</li><li>Ulashish belgisini bosing (kvadratdan chiqqan strelka). Ko'rinmasa, avval <b>•••</b> ni bosing.</li><li><b>Add to Home Screen</b> (На экран «Домой») ni tanlang va <b>Add</b> ni bosing.</li><li>Ekrandagi <b>Lug'at</b> ikonkasidan kiring.</li></ol><p class="mute">So'zlar o'rnatilgan ilovaning ichida saqlanadi, shuning uchun ularni shu yerda emas, ilovada qo'shasiz.</p></div>`}
+else{draw();reload().then(()=>{state="ready";draw();navigator.storage?.persist?.().catch(()=>{})}).catch(()=>{state="err";draw()})}
+}
+</script></body></html>
