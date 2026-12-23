@@ -1,5 +1,5 @@
 // Oflayn ishlash: ilova fayllari qurilmada saqlanadi
-const PRE="manhwa-lugat-",C=PRE+"2616249d1e",F=PRE+"font";
+const PRE="manhwa-lugat-",C=PRE+"bfb2c49453",F=PRE+"font";
 const FILES=["./","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png"];
 const CSS="https://fonts.googleapis.com/css2?family=Bangers&family=Figtree:wght@400;600;800&display=swap";
 const fonts=async()=>{const c=await caches.open(F);if(await c.match(CSS))return;const r=await fetch(CSS);if(!r.ok)return;const t=await r.clone().text();
